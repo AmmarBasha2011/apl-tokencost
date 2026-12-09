@@ -1,20 +1,20 @@
 {
-  "name": "tokencost",
-  "package": "tokencost",
-  "version": "1.0.0",
-  "title": "مكتبة tokencost — مكتبة tokencost للغة APL للغة APL",
-  "description": "مكتبة tokencost للغة APL. كلمات عربية للغة APL تلف حزمة tokencost.",
-  "entry": "tokencost_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tokencost"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tokencost"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tokencost"
+ "name": "tokencost",
+ "package": "tokencost",
+ "version": "1.0.0",
+ "title": "مكتبة tokencost للغة APL",
+ "description": "مكتبة tokencost للغة APL. كلمات عربية للغة APL تلف حزمة tokencost.",
+ "entry": "tokencost_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tokencost"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tokencost"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tokencost"
 }
