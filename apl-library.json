@@ -3,7 +3,7 @@
  "package": "tokencost",
  "version": "1.0.0",
  "title": "مكتبة tokencost للغة APL",
- "description": "مكتبة tokencost للغة APL. كلمات عربية للغة APL تلف حزمة tokencost.",
+ "description": "حساب تكلفة استدعاءات النماذج بالرموز والدولار بأسماء عربية: التسعير والتقدير.",
  "entry": "tokencost_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
